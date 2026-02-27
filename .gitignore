@@ -1,0 +1,15 @@
+# Backend
+backend/.env
+backend/private-key.pem
+__pycache__/
+*.pyc
+.venv/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
